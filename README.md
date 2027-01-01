@@ -7,7 +7,7 @@
 # ehasanlive.com
 
 Personal website of **S M Ehasanul Haque** — Odoo & full-stack developer at DUPNO International, Dhaka.
-It shows the SaaS products I've shipped (Hajj Tracking, Taka Tracker, Trade ERP, MY-Card), the Odoo 12
+It shows the SaaS products I've shipped (Hajj Tracking, Taka Tracker, Trade ERP, Kinzbazar, MY-Card), the Odoo 12
 modules I built for DUPNO, my stack, my journey, and a way for clients to start a project.
 
 ## Features

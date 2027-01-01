@@ -49,8 +49,8 @@ export const timeline = [
     when: "2026",
     title: { en: "Full SaaS products, on my own servers", bn: "নিজের সার্ভারে পূর্ণ SaaS প্রোডাক্ট" },
     text: {
-      en: "Taka Tracker, Trade ERP and Hajj Tracking in TypeScript — and ehasanlive.com rebuilt.",
-      bn: "TypeScript-এ টাকা ট্র্যাকার, ট্রেড ERP ও হজ ট্র্যাকিং — আর ehasanlive.com নতুন করে।",
+      en: "Taka Tracker, Trade ERP, Hajj Tracking and Kinzbazar in TypeScript — and ehasanlive.com rebuilt.",
+      bn: "TypeScript-এ টাকা ট্র্যাকার, ট্রেড ERP, হজ ট্র্যাকিং ও Kinzbazar — আর ehasanlive.com নতুন করে।",
     },
   },
   {
