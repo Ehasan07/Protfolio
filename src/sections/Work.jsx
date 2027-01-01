@@ -1,11 +1,12 @@
-import { useRef, useState } from "react";
-import { AnimatePresence, LayoutGroup, motion, useScroll } from "framer-motion";
+import { useState } from "react";
+import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import { ArrowUpRight, Lock, Maximize2, Sparkles } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
 import SectionHeader from "../components/ui/SectionHeader";
 import Reveal from "../components/ui/Reveal";
 import SpotlightCard from "../components/ui/SpotlightCard";
 import ProductCard from "../components/work/ProductCard";
+import ProjectOrbit from "../components/work/ProjectOrbit";
 import StackChips from "../components/work/StackChips";
 import { SiOdoo } from "react-icons/si";
 import { moreProjects, odooModules, products, projectFilters } from "../data/projects";
@@ -14,15 +15,18 @@ import { useSettings } from "../context/SettingsContext";
 import { useUI } from "../context/UIContext";
 import useMediaQuery from "../hooks/useMediaQuery";
 
-function ProductStack() {
-  const ref = useRef(null);
-  const stack = useMediaQuery("(min-width: 768px)");
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
+// The 3D ring needs a wide, tall screen and motion; everything else gets a
+// plain list of cards.
+function FeaturedProducts() {
+  const { reducedMotion } = useSettings();
+  const roomy = useMediaQuery("(min-width: 1024px) and (min-height: 690px)");
+
+  if (roomy && !reducedMotion) return <ProjectOrbit projects={products} />;
 
   return (
-    <div ref={ref} className="relative mt-14">
+    <div className="mt-14 space-y-8">
       {products.map((p, i) => (
-        <ProductCard key={p.id} project={p} index={i} total={products.length} progress={scrollYProgress} stack={stack} />
+        <ProductCard key={p.id} project={p} index={i} />
       ))}
     </div>
   );
@@ -201,7 +205,7 @@ export default function Work() {
     <section id="work" className="relative py-20 sm:py-28">
       <div className="container">
         <SectionHeader index="03" eyebrow={t.work.eyebrow} title={t.work.title} lead={t.work.lead} />
-        <ProductStack />
+        <FeaturedProducts />
         <OdooModules />
         <MoreProjects />
       </div>

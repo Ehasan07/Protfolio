@@ -1,4 +1,4 @@
-import { motion, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowUpRight, Check, Maximize2 } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
 import BrowserFrame from "./BrowserFrame";
@@ -10,26 +10,24 @@ import { localDigits } from "../../lib/digits";
 
 const host = (url) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
-// One featured product. On desktop the cards stick and stack: each one shrinks
-// slightly as the next slides over it (progress comes from the parent).
-export default function ProductCard({ project, index, total, progress, stack }) {
+// One featured product, for screens too small for the 3D ring: the card swings
+// up into place as it scrolls into view.
+export default function ProductCard({ project, index }) {
   const { t, tr, lang } = useSettings();
   const { openProject } = useUI();
   // Under the cover: up to two wide screenshots, plus a phone-shaped tile for a mobile one.
   const extras = project.gallery.slice(1);
   const phone = extras.find((src) => src.includes("-mobile"));
   const wide = extras.filter((src) => src !== phone).slice(0, phone ? 1 : 2);
-  const scale = useTransform(progress, [index / total, 1], [1, stack ? 1 - (total - index - 1) * 0.045 : 1]);
-
   return (
-    <div className="md:sticky" style={{ top: `calc(6.5rem + ${index * 22}px)` }}>
+    <div>
       <motion.article
-        style={{ scale }}
-        initial={{ opacity: 0, y: 60 }}
-        whileInView={{ opacity: 1, y: 0 }}
+        style={{ transformPerspective: 1200 }}
+        initial={{ opacity: 0, y: 60, rotateX: 14, scale: 0.96 }}
+        whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-        className="relative mb-8 origin-top overflow-hidden rounded-[2rem] border border-line/10 bg-elev shadow-[0_-20px_60px_-30px_rgb(0_0_0/0.5)]"
+        className="relative origin-top overflow-hidden rounded-[2rem] border border-line/10 bg-elev shadow-card"
       >
         <div
           aria-hidden

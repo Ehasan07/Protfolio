@@ -22,6 +22,11 @@ export function scrollToId(id) {
   else window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY + NAV_OFFSET, behavior: "smooth" });
 }
 
+export function scrollToY(y) {
+  if (lenis) lenis.scrollTo(y, { duration: 1.2 });
+  else window.scrollTo({ top: y, behavior: "smooth" });
+}
+
 // Overlays (menu, modal, palette) stack, so count locks instead of toggling.
 export function lockScroll() {
   locks += 1;
