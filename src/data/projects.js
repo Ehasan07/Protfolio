@@ -140,6 +140,35 @@ export const products = [
     code: null,
     note: { en: "Source private", bn: "সোর্স কোড প্রাইভেট" },
   },
+  {
+    id: "dhakar-golpo",
+    title: "Dhakar Golpo",
+    kicker: { en: "Browser game · Story RPG", bn: "ব্রাউজার গেম · গল্পের RPG" },
+    year: 2027,
+    status: "live",
+    image: "/work/dhakar-golpo.webp",
+    gallery: [
+      "/work/dhakar-golpo.webp",
+      "/work/gallery/golpo-rain.webp",
+      "/work/gallery/golpo-fog.webp",
+      "/work/gallery/golpo-dialogue.webp",
+      "/work/gallery/golpo-rail.webp",
+      "/work/gallery/golpo-mobile.webp",
+    ],
+    tagline: "ঢাকার দুটি গল্প — পুরোটাই কোডে আঁকা",
+    summary: {
+      en: "Two Bangla story games set in Dhaka — a monsoon flood and a foggy Victory Day morning — played as isometric RPGs in the browser. No engine and no sprite sheets: every scene and character is drawn in code.",
+      bn: "ঢাকার পটভূমিতে দুটি বাংলা গল্পের গেম — বর্ষার বন্যা আর কুয়াশাঢাকা বিজয় দিবসের ভোর — ব্রাউজারেই আইসোমেট্রিক RPG। কোনো ইঞ্জিন বা স্প্রাইট শিট নেই: প্রতিটি দৃশ্য ও চরিত্র কোডে আঁকা।",
+    },
+    highlights: [
+      { en: "Own isometric engine on plain canvas: lighting, rain, fog and reflections", bn: "সাধারণ ক্যানভাসে নিজের আইসোমেট্রিক ইঞ্জিন: আলো, বৃষ্টি, কুয়াশা ও প্রতিফলন" },
+      { en: "Branching dialogue with skill checks and three endings in each story", bn: "স্কিল চেকসহ শাখা-প্রশাখার সংলাপ, প্রতি গল্পে তিনটি সমাপ্তি" },
+      { en: "Built for phones first: tap to walk, animated cutscenes and Web Audio sound", bn: "ফোনের জন্যই আগে বানানো: ট্যাপ করে হাঁটা, অ্যানিমেটেড দৃশ্য ও Web Audio শব্দ" },
+    ],
+    stack: ["JavaScript", "Canvas", "Web Audio", "Cloudflare Workers"],
+    live: "https://game.ehasanlive.com",
+    code: `${GH}/dhakar-golpo`,
+  },
 ];
 
 export const odooModules = [

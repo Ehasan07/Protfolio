@@ -46,6 +46,14 @@ export const education = [
 
 export const timeline = [
   {
+    when: "2027",
+    title: { en: "A game, drawn entirely in code", bn: "পুরোটা কোডে আঁকা একটি গেম" },
+    text: {
+      en: "Dhakar Golpo: two Bangla story RPGs in the browser, on game.ehasanlive.com.",
+      bn: "ঢাকার গল্প: ব্রাউজারে দুটি বাংলা গল্পের RPG, game.ehasanlive.com-এ।",
+    },
+  },
+  {
     when: "2026",
     title: { en: "Full SaaS products, on my own servers", bn: "নিজের সার্ভারে পূর্ণ SaaS প্রোডাক্ট" },
     text: {

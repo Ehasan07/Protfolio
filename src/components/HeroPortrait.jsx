@@ -125,7 +125,7 @@ export default function HeroPortrait() {
           <span className="absolute inline-flex h-full w-full animate-ping2 rounded-full bg-primary" />
           <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
         </span>
-        <span className="text-sm font-medium">{tr({ en: "5 products live", bn: "৫টি প্রোডাক্ট লাইভ" })}</span>
+        <span className="text-sm font-medium">{tr({ en: "6 products live", bn: "৬টি প্রোডাক্ট লাইভ" })}</span>
       </motion.div>
     </motion.div>
   );

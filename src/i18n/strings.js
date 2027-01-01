@@ -43,7 +43,7 @@ export const strings = {
     work: {
       eyebrow: "Selected work",
       title: "Products I've built and shipped",
-      lead: "Five products live on the web — SaaS and e-commerce — plus the Odoo modules behind DUPNO's operations.",
+      lead: "Six products live on the web — SaaS, e-commerce and a game — plus the Odoo modules behind DUPNO's operations.",
       live: "Live",
       private: "Private",
       visit: "Visit live site",
@@ -186,7 +186,7 @@ export const strings = {
     work: {
       eyebrow: "বাছাই করা কাজ",
       title: "যে প্রোডাক্টগুলো বানিয়ে চালু করেছি",
-      lead: "পাঁচটি প্রোডাক্ট লাইভ চলছে — SaaS ও ই-কমার্স — সাথে DUPNO-এর অপারেশন চালানো Odoo মডিউলগুলো।",
+      lead: "ছয়টি প্রোডাক্ট লাইভ চলছে — SaaS, ই-কমার্স ও গেম — সাথে DUPNO-এর অপারেশন চালানো Odoo মডিউলগুলো।",
       live: "লাইভ",
       private: "প্রাইভেট",
       visit: "লাইভ সাইট দেখুন",

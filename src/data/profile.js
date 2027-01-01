@@ -38,8 +38,8 @@ export const profile = {
       bn: "আমি ঢাকার DUPNO International-এ Odoo ও ফুল-স্ট্যাক ডেভেলপার। অফিসে কোম্পানির ভেহিকল-ট্র্যাকিং (VTS) অপারেশনের জন্য Odoo 12 মডিউল বানাই — ফ্লিট রেজিস্টার, সিম রিচার্জ, বাংলা ভয়েস ক্যাম্পেইন, ট্র্যাকিং সার্টিফিকেট, যন্ত্রপাতি হস্তান্তর আর কল-সেন্টার ডেস্ক।",
     },
     {
-      en: "Outside them I build Bangla-first SaaS: a Hajj agency platform, a personal finance app, a trading ERP, an online store and a digital business card — each one deployed on a real server, with backups, used by real people.",
-      bn: "এর বাইরে নিজের বাংলা-প্রথম SaaS বানাই: হজ এজেন্সির প্ল্যাটফর্ম, ব্যক্তিগত হিসাবের অ্যাপ, ট্রেডিং ERP, অনলাইন স্টোর আর ডিজিটাল বিজনেস কার্ড — প্রতিটি আসল সার্ভারে ডিপ্লয় করা, ব্যাকআপসহ, আসল মানুষ ব্যবহার করছে।",
+      en: "Outside them I build Bangla-first SaaS: a Hajj agency platform, a personal finance app, a trading ERP, an online store and a digital business card — each one deployed on a real server, with backups, used by real people. I also built Dhakar Golpo, two Bangla story games that run in the browser.",
+      bn: "এর বাইরে নিজের বাংলা-প্রথম SaaS বানাই: হজ এজেন্সির প্ল্যাটফর্ম, ব্যক্তিগত হিসাবের অ্যাপ, ট্রেডিং ERP, অনলাইন স্টোর আর ডিজিটাল বিজনেস কার্ড — প্রতিটি আসল সার্ভারে ডিপ্লয় করা, ব্যাকআপসহ, আসল মানুষ ব্যবহার করছে। সাথে বানিয়েছি ঢাকার গল্প — ব্রাউজারে খেলার দুটি বাংলা গল্পের গেম।",
     },
   ],
 
@@ -53,7 +53,7 @@ export const profile = {
 
   stats: [
     { value: 6, suffix: "", label: { en: "Odoo modules in production", bn: "প্রোডাকশনে Odoo মডিউল" } },
-    { value: 5, suffix: "", label: { en: "Live products shipped", bn: "চালু লাইভ প্রোডাক্ট" } },
+    { value: 6, suffix: "", label: { en: "Live products shipped", bn: "চালু লাইভ প্রোডাক্ট" } },
     { value: 25, suffix: "+", label: { en: "Public repositories", bn: "পাবলিক রিপোজিটরি" } },
     { value: 2023, suffix: "", static: true, label: { en: "Shipping at DUPNO since", bn: "DUPNO-তে কাজ শুরু" } },
   ],

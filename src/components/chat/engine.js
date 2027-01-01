@@ -23,6 +23,7 @@ const ALIASES = {
   takatracker: ["taka tracker", "takatracker", "টাকা ট্র্যাকার", "finance app"],
   "trade-erp": ["trade erp", "trade-erp", "rod", "cement", "ট্রেড"],
   kinzbazar: ["kinzbazar", "kinbazar", "e-commerce", "ecommerce", "কিনজবাজার", "ই-কমার্স"],
+  "dhakar-golpo": ["dhakar golpo", "dhakar", "rpg", "ঢাকার গল্প"],
   mycard: ["my-card", "mycard", "my card", "business card", "মাই-কার্ড", "মাই কার্ড"],
   fleet: ["fleet", "vts fleet", "google sheet", "ফ্লিট"],
   recharge: ["recharge", "top-up", "topup", "রিচার্জ"],
@@ -173,7 +174,7 @@ const ANSWERS = {
       ),
     ].join("\n"),
     actions: [{ type: "scroll", label: L(lang, "Open the work", "কাজগুলো দেখুন"), value: "work" }],
-    chips: ["Hajj Tracking", "Taka Tracker", "Trade ERP", "Kinzbazar", "MY-Card"],
+    chips: ["Hajj Tracking", "Taka Tracker", "Trade ERP", "Kinzbazar", "MY-Card", "Dhakar Golpo"],
   }),
   skills: (lang) => ({
     text: skillGroups.map((g) => `**${pick(lang, g.title)}** — ${g.items.join(", ")}`).join("\n\n"),
