@@ -45,7 +45,8 @@ function Slide({ project, index, total, position, active, onSelect }) {
   const rotateY = useTransform(angle, (a) => Math.sin(a) * 42);
   const opacity = useTransform(angle, (a) => 0.12 + 0.88 * ((Math.cos(a) + 1) / 2) ** 2);
   const zIndex = useTransform(angle, (a) => Math.round(Math.cos(a) * 100) + 100);
-  const phone = project.gallery.find((src) => src.includes("-mobile"));
+  // Some covers already draw a phone; a floating one would make two.
+  const phone = project.coverHasPhone ? null : project.gallery.find((src) => src.includes("-mobile"));
 
   return (
     <motion.div className="absolute left-1/2 top-0 w-full" style={{ x, z, rotateY, opacity, zIndex }}>

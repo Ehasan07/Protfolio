@@ -57,6 +57,7 @@ export const products = [
     year: 2026,
     status: "live",
     image: "/work/erp.webp",
+    coverHasPhone: true,
     gallery: [
       "/work/erp.webp",
       "/work/gallery/trade-desktop.webp",
@@ -121,6 +122,7 @@ export const products = [
     year: 2025,
     status: "live",
     image: "/work/mycard.webp",
+    coverHasPhone: true,
     gallery: ["/work/mycard.webp", "/work/gallery/mycard-desktop.webp", "/work/gallery/mycard-mobile.webp"],
     tagline: "The last business card you'll ever print.",
     summary: {
